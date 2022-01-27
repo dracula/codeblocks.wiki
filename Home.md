@@ -1,3 +1,3 @@
 ## What languages are supported?
 
-Since Code::Blocks requires the theme for each language to be configured separately, This theme currently supports Java, C/C++ and Markdown. They are the most often used languages with Code::Blocks. Other languages will be added but Code::Blocks supports [a lot of languages](https://wiki.codeblocks.org/index.php/Languages_supported_by_Code::Blocks_lexers) and no way to apply a theme universally to all of them so they'll take some time to add.
+Since Code::Blocks requires the theme for each language to be configured separately, This theme currently supports Java, C/C++, Markdown and Plain Text. They are the most often used languages with Code::Blocks. Other languages will be added but Code::Blocks supports [a lot of languages](https://wiki.codeblocks.org/index.php/Languages_supported_by_Code::Blocks_lexers) and no way to apply a theme universally to all of them so they'll take some time to add.
